@@ -4,6 +4,10 @@ A small Python project that estimates a **"listening age"** from my Apple Music 
 
 **My result: a listening age of 54.**
 
+**Try it live:** https://kailamoore-creator.github.io/listening-age/
+
+Built with Python, HTML, CSS, and JavaScript, and hosted on GitHub Pages.
+
 ## How it works
 
 People tend to bond most with music from their teenage years. So each song implies an age: how old you'd be today if you were a teenager when that song came out.
@@ -42,6 +46,10 @@ Songs are combined with a **rank-weighted average**, so my #1 song counts the mo
 
 ## Run it
 
+**In the browser:** open the live link above. The page uses the same logic, rewritten in JavaScript (`index.html`), and lets you enter your own songs.
+
+**In Python:**
+
 1. Install Python 3
 2. Download `listening_age.py`
 3. Run: `python listening_age.py`
@@ -50,7 +58,7 @@ Output includes the weighted average release year, the listening age, and my old
 
 ## Next steps
 
-- [ ] Add a simple web app (Streamlit) so others can try it
+- [x] Add a simple web version (GitHub Pages) so others can try it
 - [ ] Add a decade breakdown chart
 - [ ] Let users upload a Replay screenshot and read the songs with OCR
 - [ ] Explore pulling listening data through Apple Music instead of typing it in
