@@ -25,17 +25,6 @@ ANCHOR_AGE = 16       # the age we assume people "bond" with music
 # Release years were entered manually and should be double-checked.
 # ---------------------------------------------------------------
 songs = [
-    {"title": "End of the Road", "artist": "Boyz II Men", "year": 1992},
-    {"title": "Soon as I Get Home", "artist": "Faith Evans", "year": 1995},
-    {"title": "Sweet Lady", "artist": "Tyrese", "year": 1998},
-    {"title": "My Life", "artist": "Mary J. Blige", "year": 1994},
-    {"title": "Here Comes the Pain Again", "artist": "Karyn White", "year": 1991},
-    {"title": "The Whole Town's Laughing at Me", "artist": "Teddy Pendergrass", "year": 1977},
-    {"title": "Get Ready", "artist": "The Temptations", "year": 1966},
-    {"title": "(I Know) I'm Losing You", "artist": "The Temptations", "year": 1966},
-    {"title": "On Bended Knee", "artist": "Boyz II Men", "year": 1994},
-    {"title": "I Can Love You (feat. Lil' Kim)", "artist": "Mary J. Blige", "year": 1997},
-    {"title": "Everything", "artist": "Mary J. Blige", "year": 1997},
     {"title": "Brokenhearted (feat. Wanya Morris)", "artist": "Brandy", "year": 1995},
     {"title": "Sittin' Up In My Room", "artist": "Brandy", "year": 1995},
     {"title": "Almost Doesn't Count", "artist": "Brandy", "year": 1998},
@@ -47,6 +36,17 @@ songs = [
     {"title": "I Don't Love You Anymore", "artist": "Teddy Pendergrass", "year": 1979},
     {"title": "Do Right Woman, Do Right Man", "artist": "Aretha Franklin", "year": 1967},
     {"title": "The Girl's Alright With Me", "artist": "The Temptations", "year": 1964},
+    {"title": "End of the Road", "artist": "Boyz II Men", "year": 1992},
+    {"title": "Soon as I Get Home", "artist": "Faith Evans", "year": 1995},
+    {"title": "Sweet Lady", "artist": "Tyrese", "year": 1998},
+    {"title": "My Life", "artist": "Mary J. Blige", "year": 1994},
+    {"title": "Here Comes the Pain Again", "artist": "Karyn White", "year": 1991},
+    {"title": "The Whole Town's Laughing at Me", "artist": "Teddy Pendergrass", "year": 1977},
+    {"title": "Get Ready", "artist": "The Temptations", "year": 1966},
+    {"title": "(I Know) I'm Losing You", "artist": "The Temptations", "year": 1966},
+    {"title": "On Bended Knee", "artist": "Boyz II Men", "year": 1994},
+    {"title": "I Can Love You (feat. Lil' Kim)", "artist": "Mary J. Blige", "year": 1997},
+    {"title": "Everything", "artist": "Mary J. Blige", "year": 1997},
 ]
 
 
