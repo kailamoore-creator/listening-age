@@ -2,7 +2,7 @@
 
 A small Python project that estimates a **"listening age"** from my Apple Music Replay 2026 top songs, based on when my favorite music was released.
 
-**My result: a listening age of 54.**
+**My result: a listening age of 55.**
 
 **Try it live:** https://kailamoore-creator.github.io/listening-age/
 
@@ -23,7 +23,7 @@ Songs are combined with a **rank-weighted average**, so my #1 song counts the mo
 
 | Method | Avg. release year | Listening age |
 |---|---|---|
-| Rank-weighted (main result) | 1988.4 | **54** |
+| Rank-weighted (main result) | 1987.0 | **55** |
 | Unweighted (for comparison) | 1986.4 | 56 |
 
 ## Data
